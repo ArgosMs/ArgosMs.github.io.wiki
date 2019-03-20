@@ -1,4 +1,4 @@
-After the recent shootings in Christchurch, I became interested in conducting a quick discourse analysis on the website 4chan and the group /pol/, which was said to be an online forum where the shooter was an active member.
+After the recent [shootings](https://nypost.com/2019/03/14/new-zealand-mosque-shooter-livestreamed-killings-on-facebook/) in Christchurch, I became interested in conducting a quick discourse analysis on the website 4chan and the group /pol/, which was said to be an online forum where the shooter was an active member.
 
 When I first entered the forum, I felt a bit lost and overwhelmed mainly because of the amount of unstructured texts and images in it. I quickly realized that I would not be able to make sense of all this text just by reading them one by one.
 
